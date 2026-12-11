@@ -359,3 +359,13 @@
     gap: 0.35rem;
   }
 }
+
+.comparison-line .bar-fill.download {
+  background: #55c5e8 !important;
+  background-color: #55c5e8 !important;
+}
+
+.comparison-line .bar-fill.upload {
+  background: #9b8cff !important;
+  background-color: #9b8cff !important;
+}
